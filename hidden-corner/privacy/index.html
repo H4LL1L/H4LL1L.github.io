@@ -57,21 +57,24 @@
   <img src="../../support/hidden-corner.png?v=2" alt="Hidden Corner">
   <h1 data-lang="en">Privacy Policy</h1>
   <h1 data-lang="tr">Gizlilik Politikası</h1>
-  <p class="updated" data-lang="en">Hidden Corner · Last updated: November 17, 2026</p>
-  <p class="updated" data-lang="tr">Hidden Corner · Son güncelleme: 17 Kasım 2026</p>
+  <p class="updated" data-lang="en">Hidden Corner · Last updated: December 20, 2026</p>
+  <p class="updated" data-lang="tr">Hidden Corner · Son güncelleme: 20 Aralık 2026</p>
 </header>
 <main>
 <article id="en" data-lang="en">
 
   <h2>Overview</h2>
-  <p>This policy explains what data Hidden Corner collects, why, and how third-party services process it. Hidden Corner is a hidden-object game made by the Hidden Corner team ("we"). There is no account and no sign-in, and the game does not ask for your name, email address, phone number or home address. The game works offline.</p>
+  <p>This policy explains what data Hidden Corner collects, why, and how third-party services process it. Hidden Corner is a hidden-object game made by the Hidden Corner team ("we"). There is no account and no sign-in, and the game does not ask for your real name, email address, phone number or home address. You may pick a nickname and an avatar, which other players can see (see "Nickname, leaderboard and teams"). Levels can be played offline; the leaderboard, teams, notifications, ads and downloads of new levels need an internet connection.</p>
 
   <h2>Data we collect</h2>
   <ul>
     <li><strong>Advertising identifiers:</strong> the IDFA on iOS or the Advertising ID on Android, used by the ad SDK to show and measure ads, but only as allowed by your tracking choice.</li>
     <li><strong>Approximate location:</strong> a rough location derived from your IP address, used by AdMob to serve ads.</li>
     <li><strong>Ad interaction data:</strong> how you interact with ads.</li>
-    <li><strong>Gameplay analytics:</strong> anonymous events such as levels started and finished, app version, device model, language and country. Each player is identified by a random ID, not by name or email.</li>
+    <li><strong>Gameplay analytics:</strong> events such as levels started and finished, app version, device model, language and country, and, if you came from one of our ads, which campaign it was. Each player is identified by a random ID, not by email or real name. If you chose a nickname, it is stored with that ID.</li>
+    <li><strong>Nickname, avatar and progress for the leaderboard:</strong> the nickname and avatar you choose and the number of levels you have completed.</li>
+    <li><strong>Team data:</strong> if you create or join a team: the team name, description and logo you enter, your membership and its activity (joined, left), and the country of the team.</li>
+    <li><strong>Notification data:</strong> if notifications are allowed: a push token for your device, your language, time zone and the hour you usually play, and whether you opened a notification.</li>
     <li><strong>Purchase records:</strong> which items you bought, so that purchases can be restored. Payments are handled by Apple or Google; we never see your card or payment details.</li>
     <li><strong>Progress on iOS (optional):</strong> your progress may be stored in your own iCloud through Apple's key-value storage.</li>
   </ul>
@@ -82,7 +85,15 @@
     <li>To understand how the game is played and to improve it.</li>
     <li>To deliver purchases and restore them.</li>
     <li>To keep your progress on iOS through your iCloud account.</li>
+    <li>To show the leaderboard and teams.</li>
+    <li>To send reminders and game notifications.</li>
   </ul>
+
+  <h2>Nickname, leaderboard and teams</h2>
+  <p>If you choose a nickname and avatar, they appear to all players on the leaderboard together with your level count. The same applies to team members lists and the team activity feed. A team name, description and logo are visible to every player. Players can only see each other: there is no chat, no private messages, no friend lists and no way to contact another player. Names are checked against a blocklist and offensive names are refused. Please do not put personal information in a nickname, team name or description. You can change your nickname in the game; to ask us to delete it, use the Support page.</p>
+
+  <h2>Notifications</h2>
+  <p>If you allow notifications, the game registers a push token with our Supabase database and sends notifications through Firebase Cloud Messaging (Google). Notifications are reminders, rewards, new levels and leaderboard changes. You can turn them off in the game settings or in your device settings.</p>
 
   <h2>Advertising and tracking</h2>
   <p>The game shows ads through Google AdMob. To show and measure ads, AdMob may collect device identifiers, an approximate location derived from your IP address, and data about how you interact with ads.</p>
@@ -93,26 +104,27 @@
   <p>Google's policy: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">https://policies.google.com/technologies/partner-sites</a></p>
 
   <h2>Analytics</h2>
-  <p>After the consent step, the game sends anonymous gameplay events to Firebase Analytics and to our own Supabase database. Firebase Analytics uses an app-instance (installation) ID, and crash and diagnostic data may be sent to Firebase to help us fix problems.</p>
+  <p>After the consent step, the game sends gameplay events to Firebase Analytics and to our own Supabase database (the nickname, if you chose one, goes only to Supabase). Firebase Analytics uses an app-instance (installation) ID, and crash and diagnostic data may be sent to Firebase to help us fix problems.</p>
 
   <h2>Third-party services</h2>
   <ul>
     <li><a href="https://policies.google.com/privacy">Google AdMob</a> – ads</li>
     <li><a href="https://firebase.google.com/support/privacy">Firebase Analytics</a> – analytics</li>
-    <li><a href="https://supabase.com/privacy">Supabase</a> – analytics storage</li>
+    <li><a href="https://supabase.com/privacy">Supabase</a> – analytics, leaderboard, teams and notification storage</li>
+    <li><a href="https://firebase.google.com/support/privacy">Firebase Cloud Messaging</a> – notifications</li>
     <li>App Store and Google Play billing – purchases</li>
     <li>Apple iCloud key-value storage – progress save on iOS</li>
   </ul>
   <p>These services process data under their own privacy policies and may transfer data internationally.</p>
 
   <h2>Sharing</h2>
-  <p>Data is shared only with the service providers above and when required by law.</p>
+  <p>Data is shared only with the service providers above and when required by law. Your nickname, avatar, level count and team details are visible to other players of the game as described above.</p>
 
   <h2>Retention</h2>
-  <p>Purchase records are kept so that purchases can be restored. Analytics data is kept only as long as needed to run, secure and improve the game.</p>
+  <p>Purchase records are kept so that purchases can be restored. Analytics data is kept only as long as needed to run, secure and improve the game. Leaderboard, team and notification data are kept so that those features work, until you ask us to delete it.</p>
 
   <h2>Your choices and data deletion</h2>
-  <p>You can play offline, deny tracking, and change your ad choices at any time under <em>Settings &gt; Privacy options</em> in the game. On iPhone you can also change the tracking permission in the iOS Settings app. Uninstalling the game removes the data stored on your device. To ask us to delete analytics data or purchase records linked to your random player ID, contact us through the <a href="../support/">Support page</a>.</p>
+  <p>You can play offline, deny tracking, and change your ad choices at any time under <em>Settings &gt; Privacy options</em> in the game. On iPhone you can also change the tracking permission in the iOS Settings app. Uninstalling the game removes the data stored on your device. To ask us to delete analytics data, your nickname, team data or purchase records linked to your random player ID, contact us through the <a href="../support/">Support page</a>.</p>
 
   <h2>Children</h2>
   <p>Hidden Corner is not directed at children under 13 and we do not knowingly collect personal information from children under 13. If you believe a child has provided data, contact us and we will delete it.</p>
@@ -130,14 +142,17 @@
 <article id="tr" data-lang="tr">
 
   <h2>Genel bakış</h2>
-  <p>Bu politika, Hidden Corner'ın hangi verileri neden topladığını ve üçüncü taraf hizmetlerin bunları nasıl işlediğini açıklar. Hidden Corner, Hidden Corner ekibi ("biz") tarafından yapılmış bir gizli nesne oyunudur. Hesap ve giriş yoktur; oyun adını, e-posta adresini, telefon numaranı veya ev adresini istemez. Oyun çevrimdışı çalışır.</p>
+  <p>Bu politika, Hidden Corner'ın hangi verileri neden topladığını ve üçüncü taraf hizmetlerin bunları nasıl işlediğini açıklar. Hidden Corner, Hidden Corner ekibi ("biz") tarafından yapılmış bir gizli nesne oyunudur. Hesap ve giriş yoktur; oyun gerçek adını, e-posta adresini, telefon numaranı veya ev adresini istemez. Bir takma ad ve avatar seçebilirsin; bunları diğer oyuncular görür ("Takma ad, sıralama ve takımlar" bölümüne bak). Bölümler çevrimdışı oynanabilir; sıralama, takımlar, bildirimler, reklamlar ve yeni bölümlerin indirilmesi internet bağlantısı ister.</p>
 
   <h2>Toplanan veriler</h2>
   <ul>
     <li><strong>Reklam tanımlayıcıları:</strong> iOS'ta IDFA, Android'de Reklam Kimliği; reklam SDK'sı tarafından reklamları göstermek ve ölçmek için kullanılır, yalnızca takip tercihine uygun olarak.</li>
     <li><strong>Yaklaşık konum:</strong> IP adresinden türetilen kaba bir konum; AdMob tarafından reklam sunmak için kullanılır.</li>
     <li><strong>Reklam etkileşim verileri:</strong> reklamlarla nasıl etkileşim kurduğun.</li>
-    <li><strong>Oyun analizi:</strong> başlatılan ve tamamlanan bölümler, uygulama sürümü, cihaz modeli, dil ve ülke gibi anonim olaylar. Her oyuncu, ad veya e-posta yerine rastgele bir kimlikle temsil edilir.</li>
+    <li><strong>Oyun analizi:</strong> başlatılan ve tamamlanan bölümler, uygulama sürümü, cihaz modeli, dil ve ülke gibi olaylar; reklamlarımızdan geldiysen hangi kampanyadan geldiğin. Her oyuncu, e-posta veya gerçek ad yerine rastgele bir kimlikle temsil edilir. Takma ad seçtiysen bu kimlikle birlikte saklanır.</li>
+    <li><strong>Sıralama için takma ad, avatar ve ilerleme:</strong> seçtiğin takma ad ve avatar ile tamamladığın bölüm sayısı.</li>
+    <li><strong>Takım verileri:</strong> takım kurarsan veya katılırsan: yazdığın takım adı, açıklaması ve logosu, üyeliğin ve hareketleri (katıldı, ayrıldı) ve takımın ülkesi.</li>
+    <li><strong>Bildirim verileri:</strong> bildirimlere izin verdiysen: cihazın için bir bildirim anahtarı (push token), dilin, saat diliminin ve genelde oynadığın saat, ayrıca bir bildirimi açıp açmadığın.</li>
     <li><strong>Satın alma kayıtları:</strong> satın alımların geri yüklenebilmesi için hangi ürünleri satın aldığın. Ödemeyi Apple veya Google yürütür; kart veya ödeme bilgilerini hiçbir zaman görmeyiz.</li>
     <li><strong>iOS'ta ilerleme (isteğe bağlı):</strong> ilerlemen, Apple'ın anahtar-değer depolaması üzerinden kendi iCloud hesabında saklanabilir.</li>
   </ul>
@@ -148,7 +163,15 @@
     <li>Oyunun nasıl oynandığını anlamak ve geliştirmek için.</li>
     <li>Satın almaları teslim etmek ve geri yüklemek için.</li>
     <li>iOS'ta ilerlemeni iCloud hesabınla korumak için.</li>
+    <li>Sıralamayı ve takımları göstermek için.</li>
+    <li>Hatırlatma ve oyun bildirimleri göndermek için.</li>
   </ul>
+
+  <h2>Takma ad, sıralama ve takımlar</h2>
+  <p>Takma ad ve avatar seçersen, bunlar bölüm sayınla birlikte sıralamada tüm oyunculara görünür. Takım üyeleri listesi ve takım akışı için de aynısı geçerlidir. Takım adı, açıklaması ve logosunu her oyuncu görür. Oyuncular yalnızca birbirini görebilir: sohbet, özel mesaj, arkadaş listesi ve başka bir oyuncuyla iletişime geçme yolu yoktur. Adlar bir yasaklı kelime listesine karşı denetlenir ve uygunsuz adlar reddedilir. Lütfen takma ada, takım adına veya açıklamaya kişisel bilgi yazma. Takma adını oyundan değiştirebilirsin; silinmesini istersen Destek sayfasından bize yaz.</p>
+
+  <h2>Bildirimler</h2>
+  <p>Bildirimlere izin verirsen oyun, bildirim anahtarını Supabase veritabanımıza kaydeder ve bildirimleri Firebase Cloud Messaging (Google) üzerinden gönderir. Bildirimler hatırlatma, ödül, yeni bölüm ve sıralama değişikliği içindir. Oyun ayarlarından veya cihaz ayarlarından kapatabilirsin.</p>
 
   <h2>Reklamlar ve takip</h2>
   <p>Oyunda Google AdMob ile reklam gösterilir. Reklamları göstermek ve ölçmek için AdMob; cihaz tanımlayıcılarını, IP adresinden türetilen yaklaşık konumu ve reklamlarla etkileşim verilerini toplayabilir.</p>
@@ -159,26 +182,27 @@
   <p>Google politikası: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">https://policies.google.com/technologies/partner-sites</a></p>
 
   <h2>Analiz</h2>
-  <p>Onay adımından sonra oyun, anonim oyun olaylarını Firebase Analytics'e ve kendi Supabase veritabanımıza gönderir. Firebase Analytics bir uygulama örneği (kurulum) kimliği kullanır; sorunları gidermemize yardımcı olmak için çökme ve tanılama verileri Firebase'e gönderilebilir.</p>
+  <p>Onay adımından sonra oyun, oyun olaylarını Firebase Analytics'e ve kendi Supabase veritabanımıza gönderir (takma ad, seçtiysen, yalnızca Supabase'e gider). Firebase Analytics bir uygulama örneği (kurulum) kimliği kullanır; sorunları gidermemize yardımcı olmak için çökme ve tanılama verileri Firebase'e gönderilebilir.</p>
 
   <h2>Üçüncü taraf hizmetler</h2>
   <ul>
     <li><a href="https://policies.google.com/privacy">Google AdMob</a> – reklamlar</li>
     <li><a href="https://firebase.google.com/support/privacy">Firebase Analytics</a> – analiz</li>
-    <li><a href="https://supabase.com/privacy">Supabase</a> – analiz verilerinin depolanması</li>
+    <li><a href="https://supabase.com/privacy">Supabase</a> – analiz, sıralama, takım ve bildirim verilerinin depolanması</li>
+    <li><a href="https://firebase.google.com/support/privacy">Firebase Cloud Messaging</a> – bildirimler</li>
     <li>App Store ve Google Play ödeme sistemi – satın almalar</li>
     <li>Apple iCloud anahtar-değer depolaması – iOS'ta ilerleme kaydı</li>
   </ul>
   <p>Bu hizmetler verileri kendi gizlilik politikalarına göre işler ve verileri yurt dışına aktarabilir.</p>
 
   <h2>Paylaşım</h2>
-  <p>Veriler yalnızca yukarıdaki hizmet sağlayıcılarla ve yasal zorunluluk olduğunda paylaşılır.</p>
+  <p>Veriler yalnızca yukarıdaki hizmet sağlayıcılarla ve yasal zorunluluk olduğunda paylaşılır. Takma adın, avatarın, bölüm sayın ve takım bilgilerin yukarıda anlatıldığı gibi oyunun diğer oyuncularına görünür.</p>
 
   <h2>Saklama süresi</h2>
-  <p>Satın alma kayıtları, satın almaların geri yüklenebilmesi için tutulur. Analiz verileri yalnızca oyunu çalıştırmak, korumak ve geliştirmek için gereken süre kadar tutulur.</p>
+  <p>Satın alma kayıtları, satın almaların geri yüklenebilmesi için tutulur. Analiz verileri yalnızca oyunu çalıştırmak, korumak ve geliştirmek için gereken süre kadar tutulur. Sıralama, takım ve bildirim verileri bu özelliklerin çalışması için, silinmesini isteyene kadar tutulur.</p>
 
   <h2>Seçimlerin ve veri silme</h2>
-  <p>İnternetsiz oynayabilir, takibi reddedebilir ve reklam tercihlerini oyunda <em>Ayarlar &gt; Gizlilik seçenekleri</em> altından istediğin zaman değiştirebilirsin. iPhone'da takip iznini iOS Ayarlar uygulamasından da değiştirebilirsin. Oyunu silmek, cihazında saklanan verileri kaldırır. Rastgele oyuncu kimliğine bağlı analiz verilerinin veya satın alma kayıtlarının silinmesini istersen <a href="../support/">Destek sayfası</a> üzerinden bize ulaşabilirsin.</p>
+  <p>İnternetsiz oynayabilir, takibi reddedebilir ve reklam tercihlerini oyunda <em>Ayarlar &gt; Gizlilik seçenekleri</em> altından istediğin zaman değiştirebilirsin. iPhone'da takip iznini iOS Ayarlar uygulamasından da değiştirebilirsin. Oyunu silmek, cihazında saklanan verileri kaldırır. Rastgele oyuncu kimliğine bağlı analiz verilerinin, takma adının, takım verilerinin veya satın alma kayıtlarının silinmesini istersen <a href="../support/">Destek sayfası</a> üzerinden bize ulaşabilirsin.</p>
 
   <h2>Çocuklar</h2>
   <p>Hidden Corner 13 yaş altındaki çocuklara yönelik değildir ve 13 yaş altı çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun veri paylaştığını düşünüyorsan bize yaz, silelim.</p>
